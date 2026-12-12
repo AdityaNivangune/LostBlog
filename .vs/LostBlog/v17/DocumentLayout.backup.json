@@ -1,0 +1,488 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\Dot Net Project\\LostBlog\\LostBlog\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|g:\\dot net project\\lostblog\\lostblog\\lostblog\\controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|solutionrelative:lostblog\\controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|g:\\dot net project\\lostblog\\lostblog\\lostblog\\views\\post\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|solutionrelative:lostblog\\views\\post\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|g:\\dot net project\\lostblog\\lostblog\\lostblog\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|solutionrelative:lostblog\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|g:\\dot net project\\lostblog\\lostblog\\lostblog\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|solutionrelative:lostblog\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|g:\\dot net project\\lostblog\\lostblog\\lostblog\\views\\post\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|solutionrelative:lostblog\\views\\post\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|g:\\dot net project\\lostblog\\lostblog\\lostblog\\views\\post\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|solutionrelative:lostblog\\views\\post\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|g:\\dot net project\\lostblog\\lostblog\\lostblog\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|solutionrelative:lostblog\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|g:\\dot net project\\lostblog\\lostblog\\lostblog\\views\\auth\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|solutionrelative:lostblog\\views\\auth\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|g:\\dot net project\\lostblog\\lostblog\\lostblog\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|solutionrelative:lostblog\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|g:\\dot net project\\lostblog\\lostblog\\lostblog\\views\\shared\\_navbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|solutionrelative:lostblog\\views\\shared\\_navbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|g:\\dot net project\\lostblog\\lostblog\\lostblog\\models\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|solutionrelative:lostblog\\models\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|g:\\dot net project\\lostblog\\lostblog\\lostblog\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|solutionrelative:lostblog\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|g:\\dot net project\\lostblog\\lostblog\\lostblog\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|solutionrelative:lostblog\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|g:\\dot net project\\lostblog\\lostblog\\lostblog\\models\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|solutionrelative:lostblog\\models\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|g:\\dot net project\\lostblog\\lostblog\\lostblog\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|solutionrelative:lostblog\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|g:\\dot net project\\lostblog\\lostblog\\lostblog\\models\\viewmodels\\editviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|solutionrelative:lostblog\\models\\viewmodels\\editviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|g:\\dot net project\\lostblog\\lostblog\\lostblog\\lostblog.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|solutionrelative:lostblog\\lostblog.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|g:\\dot net project\\lostblog\\lostblog\\lostblog\\views\\post\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|solutionrelative:lostblog\\views\\post\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|g:\\dot net project\\lostblog\\lostblog\\lostblog\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|solutionrelative:lostblog\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|g:\\dot net project\\lostblog\\lostblog\\lostblog\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|solutionrelative:lostblog\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|g:\\dot net project\\lostblog\\lostblog\\lostblog\\views\\post\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|solutionrelative:lostblog\\views\\post\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|g:\\dot net project\\lostblog\\lostblog\\lostblog\\models\\viewmodels\\postviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|solutionrelative:lostblog\\models\\viewmodels\\postviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|g:\\dot net project\\lostblog\\lostblog\\lostblog\\helper\\removehtmltaghelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|solutionrelative:lostblog\\helper\\removehtmltaghelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|g:\\dot net project\\lostblog\\lostblog\\lostblog\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|solutionrelative:lostblog\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|g:\\dot net project\\lostblog\\lostblog\\lostblog\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|solutionrelative:lostblog\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|g:\\dot net project\\lostblog\\lostblog\\lostblog\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|solutionrelative:lostblog\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|g:\\dot net project\\lostblog\\lostblog\\lostblog\\migrations\\20261127064125_seedinginitialdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|solutionrelative:lostblog\\migrations\\20261127064125_seedinginitialdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|g:\\dot net project\\lostblog\\lostblog\\lostblog\\migrations\\20261127063722_createintialdatabasetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85A84CFF-A037-463E-919D-4F14F82916BF}|LostBlog\\LostBlog.csproj|solutionrelative:lostblog\\migrations\\20261127063722_createintialdatabasetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Navbar.cshtml",
+              "DocumentMoniker": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Views\\Shared\\_Navbar.cshtml",
+              "RelativeDocumentMoniker": "LostBlog\\Views\\Shared\\_Navbar.cshtml",
+              "ToolTip": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Views\\Shared\\_Navbar.cshtml",
+              "RelativeToolTip": "LostBlog\\Views\\Shared\\_Navbar.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAkwCMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-27T07:05:58.856Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "LostBlog\\Controllers\\AuthController.cs",
+              "ToolTip": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "LostBlog\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T14:47:23.353Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PostController.cs",
+              "DocumentMoniker": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Controllers\\PostController.cs",
+              "RelativeDocumentMoniker": "LostBlog\\Controllers\\PostController.cs",
+              "ToolTip": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Controllers\\PostController.cs",
+              "RelativeToolTip": "LostBlog\\Controllers\\PostController.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAmwFsAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T05:39:51.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Views\\Post\\Index.cshtml",
+              "RelativeDocumentMoniker": "LostBlog\\Views\\Post\\Index.cshtml",
+              "ToolTip": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Views\\Post\\Index.cshtml",
+              "RelativeToolTip": "LostBlog\\Views\\Post\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-03T10:37:49.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Views\\Post\\Detail.cshtml",
+              "RelativeDocumentMoniker": "LostBlog\\Views\\Post\\Detail.cshtml",
+              "ToolTip": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Views\\Post\\Detail.cshtml",
+              "RelativeToolTip": "LostBlog\\Views\\Post\\Detail.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAUwBsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-10T07:19:43.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Program.cs",
+              "RelativeDocumentMoniker": "LostBlog\\Program.cs",
+              "ToolTip": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Program.cs",
+              "RelativeToolTip": "LostBlog\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T16:41:23.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AccessDenied.cshtml",
+              "DocumentMoniker": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Views\\Auth\\AccessDenied.cshtml",
+              "RelativeDocumentMoniker": "LostBlog\\Views\\Auth\\AccessDenied.cshtml",
+              "ToolTip": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Views\\Auth\\AccessDenied.cshtml",
+              "RelativeToolTip": "LostBlog\\Views\\Auth\\AccessDenied.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-11T19:54:18.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "LostBlog\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "LostBlog\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAUwBkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-27T06:55:39.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Views\\Auth\\Register.cshtml",
+              "RelativeDocumentMoniker": "LostBlog\\Views\\Auth\\Register.cshtml",
+              "ToolTip": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Views\\Auth\\Register.cshtml",
+              "RelativeToolTip": "LostBlog\\Views\\Auth\\Register.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAkwDYAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-11T14:48:47.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "LostBlog\\Properties\\launchSettings.json",
+              "ToolTip": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Properties\\launchSettings.json",
+              "RelativeToolTip": "LostBlog\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAowBwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-19T16:41:37.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Views\\Post\\Create.cshtml",
+              "RelativeDocumentMoniker": "LostBlog\\Views\\Post\\Create.cshtml",
+              "ToolTip": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Views\\Post\\Create.cshtml",
+              "RelativeToolTip": "LostBlog\\Views\\Post\\Create.cshtml",
+              "ViewState": "AgIAADQAAAAAAAAAAAAqwEYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-01T05:42:40.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "LostBlog\\Views\\Auth\\Login.cshtml",
+              "ToolTip": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "LostBlog\\Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAkwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-11T18:15:52.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Models\\ViewModels\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "LostBlog\\Models\\ViewModels\\RegisterViewModel.cs",
+              "ToolTip": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Models\\ViewModels\\RegisterViewModel.cs",
+              "RelativeToolTip": "LostBlog\\Models\\ViewModels\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T14:51:35.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Models\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "LostBlog\\Models\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Models\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "LostBlog\\Models\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:17:20.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "LostBlog\\Data\\AppDbContext.cs",
+              "ToolTip": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "LostBlog\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T14:34:26.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EditViewModel.cs",
+              "DocumentMoniker": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Models\\ViewModels\\EditViewModel.cs",
+              "RelativeDocumentMoniker": "LostBlog\\Models\\ViewModels\\EditViewModel.cs",
+              "ToolTip": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Models\\ViewModels\\EditViewModel.cs",
+              "RelativeToolTip": "LostBlog\\Models\\ViewModels\\EditViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T11:05:09.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LostBlog.csproj",
+              "DocumentMoniker": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\LostBlog.csproj",
+              "RelativeDocumentMoniker": "LostBlog\\LostBlog.csproj",
+              "ToolTip": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\LostBlog.csproj",
+              "RelativeToolTip": "LostBlog\\LostBlog.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-21T06:40:54.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Views\\Post\\Delete.cshtml",
+              "RelativeDocumentMoniker": "LostBlog\\Views\\Post\\Delete.cshtml",
+              "ToolTip": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Views\\Post\\Delete.cshtml",
+              "RelativeToolTip": "LostBlog\\Views\\Post\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-10T17:16:18.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PostViewModel.cs",
+              "DocumentMoniker": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Models\\ViewModels\\PostViewModel.cs",
+              "RelativeDocumentMoniker": "LostBlog\\Models\\ViewModels\\PostViewModel.cs",
+              "ToolTip": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Models\\ViewModels\\PostViewModel.cs",
+              "RelativeToolTip": "LostBlog\\Models\\ViewModels\\PostViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T05:49:12.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "RemoveHtmlTagHelper.cs",
+              "DocumentMoniker": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Helper\\RemoveHtmlTagHelper.cs",
+              "RelativeDocumentMoniker": "LostBlog\\Helper\\RemoveHtmlTagHelper.cs",
+              "ToolTip": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Helper\\RemoveHtmlTagHelper.cs",
+              "RelativeToolTip": "LostBlog\\Helper\\RemoveHtmlTagHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T06:57:23.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Post.cs",
+              "DocumentMoniker": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Models\\Post.cs",
+              "RelativeDocumentMoniker": "LostBlog\\Models\\Post.cs",
+              "ToolTip": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Models\\Post.cs",
+              "RelativeToolTip": "LostBlog\\Models\\Post.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAQwCUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T06:29:04.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Comment.cs",
+              "DocumentMoniker": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Models\\Comment.cs",
+              "RelativeDocumentMoniker": "LostBlog\\Models\\Comment.cs",
+              "ToolTip": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Models\\Comment.cs",
+              "RelativeToolTip": "LostBlog\\Models\\Comment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T06:41:43.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Views\\Post\\Edit.cshtml",
+              "RelativeDocumentMoniker": "LostBlog\\Views\\Post\\Edit.cshtml",
+              "ToolTip": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Views\\Post\\Edit.cshtml",
+              "RelativeToolTip": "LostBlog\\Views\\Post\\Edit.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAIBJwB0AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-10T11:12:36.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "LostBlog\\Views\\_ViewImports.cshtml",
+              "ToolTip": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "LostBlog\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-01T07:51:45.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "20261127064125_SeedingInitialData.cs",
+              "DocumentMoniker": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Migrations\\20261127064125_SeedingInitialData.cs",
+              "RelativeDocumentMoniker": "LostBlog\\Migrations\\20261127064125_SeedingInitialData.cs",
+              "ToolTip": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Migrations\\20261127064125_SeedingInitialData.cs",
+              "RelativeToolTip": "LostBlog\\Migrations\\20261127064125_SeedingInitialData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T06:41:26.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20261127063722_CreateIntialDatabaseTable.cs",
+              "DocumentMoniker": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Migrations\\20261127063722_CreateIntialDatabaseTable.cs",
+              "RelativeDocumentMoniker": "LostBlog\\Migrations\\20261127063722_CreateIntialDatabaseTable.cs",
+              "ToolTip": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Migrations\\20261127063722_CreateIntialDatabaseTable.cs",
+              "RelativeToolTip": "LostBlog\\Migrations\\20261127063722_CreateIntialDatabaseTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T06:37:22.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\appsettings.json",
+              "RelativeDocumentMoniker": "LostBlog\\appsettings.json",
+              "ToolTip": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\appsettings.json",
+              "RelativeToolTip": "LostBlog\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-23T14:40:54.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Category.cs",
+              "DocumentMoniker": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "LostBlog\\Models\\Category.cs",
+              "ToolTip": "G:\\Dot Net Project\\LostBlog\\LostBlog\\LostBlog\\Models\\Category.cs",
+              "RelativeToolTip": "LostBlog\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T06:37:36.564Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
